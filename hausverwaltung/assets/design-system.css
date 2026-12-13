@@ -5,6 +5,7 @@
 @font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/dm-mono-500.woff2') format('woff2'); }
 
 :root {
+  color-scheme: dark;
   /* Aktuelle Website-Tokens; dokumentiert in DESIGN.md. */
   --bg: #08080a;
   --bg-elevated: #111114;
@@ -16,6 +17,8 @@
   --text-3: #8b8b96;          /* Sekundäre Labels */
   --text-muted: #6b6b76;
   --accent: #fb923c;
+  --accent-fill: #fb923c;
+  --accent-ink: #08080a;
   --accent-dim: rgba(251, 146, 60, 0.10);
   --accent-glow: rgba(251, 146, 60, 0.28);
   /* Kompatibilität */
@@ -37,6 +40,38 @@
   --r-ctl: 10px;
 }
 
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f8fa;
+  --bg-elevated: #ffffff;
+  --bg-card: #eef0f4;
+  --border: #d5d9e1;
+  --control-border: #777e8d;
+  --text: #191c24;
+  --text-2: #494f5d;
+  --text-3: #5d6574;
+  --text-muted: #858c99;
+  --accent: #a84408;
+  --accent-dim: rgba(168, 68, 8, .07);
+  --accent-glow: rgba(251, 146, 60, .16);
+  --line-2: #c3c9d3;
+}
+
+/* Zwei feste Symbole: Mond links = dunkel, Sonne rechts = hell.
+   Die helle Auswahlfläche markiert den aktuellen Zustand, der Fokus den Schalter. */
+button.theme-toggle { position: relative; isolation: isolate; display: inline-grid; grid-template-columns: repeat(2, 34px); align-items: center; justify-items: center; flex: none; box-sizing: border-box; width: 78px; height: 44px; padding: 4px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg-card); color: var(--text-3); cursor: pointer; }
+button.theme-toggle[hidden] { display: none; }
+button.theme-toggle::before { content: ''; position: absolute; z-index: -1; top: 4px; left: 4px; width: 34px; height: 34px; border-radius: 50%; background: var(--bg-elevated); box-shadow: 0 1px 4px rgba(0,0,0,.18); transition: transform .18s ease; }
+button.theme-toggle[aria-checked="true"]::before { transform: translateX(34px); }
+button.theme-toggle:hover { border-color: var(--control-border); }
+button.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 999px; }
+button.theme-toggle svg { display: block; width: 17px; height: 17px; }
+button.theme-toggle .theme-moon { grid-column: 1; grid-row: 1; }
+button.theme-toggle .theme-sun { grid-column: 2; grid-row: 1; }
+button.theme-toggle[aria-checked="false"] .theme-moon,
+button.theme-toggle[aria-checked="true"] .theme-sun { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { button.theme-toggle::before { transition: none; } }
+@media print { button.theme-toggle { display: none; } }
 
 /* Portabler Komponentenbereich: auf <body> oder einen App-Container setzen. */
 .md-ui { font-family: var(--sans); font-size: 16px; line-height: 1.6; color: var(--text); background: var(--bg); }
@@ -47,8 +82,8 @@
 .md-ui a { color: var(--accent); text-underline-offset: .22em; }
 .md-ui :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .md-card { padding: clamp(20px, 3vw, 32px); border: 1px solid var(--border); border-radius: var(--r-card); background: var(--bg-elevated); }
-.md-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 12px 20px; border: 1px solid var(--accent); border-radius: var(--r-ctl); font: 500 .85rem/1.4 var(--mono); background: var(--accent); color: var(--bg); text-decoration: none; cursor: pointer; }
-.md-ui a.md-button { color: var(--bg); }
+.md-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 12px 20px; border: 1px solid var(--accent-fill); border-radius: var(--r-ctl); font: 500 .85rem/1.4 var(--mono); background: var(--accent-fill); color: var(--accent-ink); text-decoration: none; cursor: pointer; }
+.md-ui a.md-button { color: var(--accent-ink); }
 .md-button:hover { filter: brightness(1.08); }
 .md-button--secondary, .md-ui a.md-button--secondary { color: var(--text); background: transparent; border-color: var(--text-3); }
 .md-avatar { display: block; width: 112px; height: auto; object-fit: contain; }

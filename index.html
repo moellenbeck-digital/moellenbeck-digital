@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Moellenbeck-Digital UG — Software-Engineering, Automatisierung und KI-Agenten. Digital &amp; Remote.">
   <meta name="theme-color" content="#08080a">
+  <script src="assets/theme.js"></script>
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://moellenbeck-digital.io/">
@@ -38,6 +39,7 @@
   <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://moellenbeck-digital.io/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://moellenbeck-digital.io/"}]}, {"@type": "Organization", "@id": "https://moellenbeck-digital.io/#org", "name": "Moellenbeck-Digital UG (haftungsbeschränkt)", "legalName": "Moellenbeck-Digital UG (haftungsbeschränkt)", "url": "https://moellenbeck-digital.io/", "logo": "https://moellenbeck-digital.io/assets/md_variante1.svg", "address": {"@type": "PostalAddress", "streetAddress": "Luisenstraße 59", "postalCode": "45892", "addressLocality": "Gelsenkirchen", "addressCountry": "DE"}, "contactPoint": {"@type": "ContactPoint", "email": "admin@moellenbeck-digital.io", "contactType": "Kontakt"}, "description": "Software, Automatisierung und KI-Agenten. Digital & Remote.", "alternateName": "Moellenbeck-Digital"}, {"@type": "WebSite", "@id": "https://moellenbeck-digital.io/#website", "url": "https://moellenbeck-digital.io/", "name": "Moellenbeck-Digital", "publisher": {"@id": "https://moellenbeck-digital.io/#org"}, "inLanguage": "de", "alternateName": "Moellenbeck-Digital UG (haftungsbeschränkt)"}, {"@type": "Service", "@id": "https://moellenbeck-digital.io/#service", "name": "Software, Automatisierung und KI-Agenten", "provider": {"@id": "https://moellenbeck-digital.io/#org"}, "url": "https://moellenbeck-digital.io/", "description": "Moellenbeck-Digital baut Software, Automatisierung und KI-Agenten. Unsere Agenten bereiten vor – entscheiden tut ein Mensch."}, {"@type": "FAQPage", "@id": "https://moellenbeck-digital.io/#faq", "mainEntity": [{"@type": "Question", "name": "Was baut Moellenbeck-Digital?", "acceptedAnswer": {"@type": "Answer", "text": "Moellenbeck-Digital baut Software, Automatisierung und KI-Agenten."}}, {"@type": "Question", "name": "Wer entscheidet über die Arbeit der Agenten?", "acceptedAnswer": {"@type": "Answer", "text": "Unsere Agenten bereiten vor – entscheiden tut ein Mensch."}}, {"@type": "Question", "name": "Was ist MD_Process?", "acceptedAnswer": {"@type": "Answer", "text": "Einen Ablauf in normaler Sprache beschreiben, statt ihn zu programmieren. Daraus entsteht ein Prozessmodell. Agenten arbeiten die Schritte ab, der Mensch entscheidet."}}, {"@type": "Question", "name": "Was ist ein KI-Mitarbeiter?", "acceptedAnswer": {"@type": "Answer", "text": "KI-Mitarbeiter übernehmen feste Aufgaben. Beispiel Hausverwaltung: Der KI-Mitarbeiter liest den Eingang, erkennt Notfälle und bereitet Maßnahmen mit Quellen vor. Pilotphase startet bald. Außer der Standardantwort geht ohne Freigabe nichts raus."}}, {"@type": "Question", "name": "Was ist BloomMD?", "acceptedAnswer": {"@type": "Answer", "text": "BloomMD macht Markdown-Notizen zu Mindmaps – eine Wissensbasis, die Menschen lesen und Agenten per MCP pflegen."}}, {"@type": "Question", "name": "Was ist wave-mesh?", "acceptedAnswer": {"@type": "Answer", "text": "wave-mesh verbindet Geräte direkt über WireGuard, auch hinter NAT – mit einem Koordinationsserver, den du selbst betreibst."}}, {"@type": "Question", "name": "Wie erreiche ich Moellenbeck-Digital?", "acceptedAnswer": {"@type": "Answer", "text": "Schreiben Sie uns an admin@moellenbeck-digital.io."}}]}, {"@type": "WebPage", "@id": "https://moellenbeck-digital.io/#webpage", "url": "https://moellenbeck-digital.io/", "name": "Moellenbeck-Digital: Software, Automatisierung, KI-Agenten", "inLanguage": "de", "isPartOf": {"@id": "https://moellenbeck-digital.io/#website"}, "about": {"@id": "https://moellenbeck-digital.io/#org"}, "breadcrumb": {"@id": "https://moellenbeck-digital.io/#breadcrumb"}, "dateModified": "2026-11-27"}]}</script>
+  <link rel="stylesheet" href="assets/theme.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -58,6 +60,10 @@
         </nav>
       </details>
       <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle role="switch" aria-label="Helles Design" aria-checked="false" hidden>
+          <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg>
+        </button>
 
         <a class="nav-cta" href="#kontakt" data-sound="click">Kontakt</a>
       </div>
@@ -308,16 +314,16 @@
           <article class="pcard reveal" style="--tone:52,211,153">
             <div class="pcard-visual" aria-hidden="true" data-mx="process">
               <svg viewBox="0 0 320 170" fill="none">
-                <rect x="14" y="12" width="292" height="34" rx="4" fill="#16161a" stroke="#222228"/>
-                <text x="26" y="33" fill="#e8e8ed" font-family="DM Mono, ui-monospace, monospace" font-size="9.5"><tspan fill="currentColor">&gt; </tspan>„Wenn eine Rechnung reinkommt, prüft …“</text>
-                <path data-mx="link" d="M160 48 V66" stroke="#6b6b76" stroke-width="1" stroke-dasharray="3 4"/>
-                <g data-mx="wires" stroke="#6b6b76" stroke-width="1.2"><path d="M40 110 H58"/><path d="M124 110 H142"/><path d="M178 110 H192 M178 110 V84 H192 M178 110 V136 H192"/></g>
-                <circle data-mx="start" cx="29" cy="110" r="10" fill="#16161a" stroke="#6b6b76" stroke-width="1.2"/>
-                <rect data-mx="task" x="58" y="93" width="66" height="34" rx="4" fill="#16161a" stroke="#6b6b76" stroke-width="1.2"/>
-                <path data-mx="gate" d="M160 92 L178 110 L160 128 L142 110 Z" fill="#16161a" stroke="#6b6b76" stroke-width="1.2"/>
-                <rect data-mx="ask" x="192" y="70" width="112" height="28" rx="4" fill="#16161a" stroke="#222228"/>
+                <rect x="14" y="12" width="292" height="34" rx="4" fill="var(--bg-card)" stroke="var(--border)"/>
+                <text x="26" y="33" fill="var(--text)" font-family="DM Mono, ui-monospace, monospace" font-size="9.5"><tspan fill="currentColor">&gt; </tspan>„Wenn eine Rechnung reinkommt, prüft …“</text>
+                <path data-mx="link" d="M160 48 V66" stroke="var(--text-3)" stroke-width="1" stroke-dasharray="3 4"/>
+                <g data-mx="wires" stroke="var(--text-3)" stroke-width="1.2"><path d="M40 110 H58"/><path d="M124 110 H142"/><path d="M178 110 H192 M178 110 V84 H192 M178 110 V136 H192"/></g>
+                <circle data-mx="start" cx="29" cy="110" r="10" fill="var(--bg-card)" stroke="var(--text-3)" stroke-width="1.2"/>
+                <rect data-mx="task" x="58" y="93" width="66" height="34" rx="4" fill="var(--bg-card)" stroke="var(--text-3)" stroke-width="1.2"/>
+                <path data-mx="gate" d="M160 92 L178 110 L160 128 L142 110 Z" fill="var(--bg-card)" stroke="var(--text-3)" stroke-width="1.2"/>
+                <rect data-mx="ask" x="192" y="70" width="112" height="28" rx="4" fill="var(--bg-card)" stroke="var(--border)"/>
                 <rect data-mx="human" x="192" y="122" width="112" height="28" rx="4" fill="currentColor" fill-opacity=".12" stroke="currentColor"/>
-                <g font-family="DM Mono, ui-monospace, monospace" font-size="9" text-anchor="middle"><text x="91" y="113" fill="#e8e8ed">agent prüft</text><text x="248" y="88" fill="#e8e8ed">rückfrage</text><text x="248" y="140" fill="currentColor">mensch gibt frei</text></g>
+                <g font-family="DM Mono, ui-monospace, monospace" font-size="9" text-anchor="middle"><text x="91" y="113" fill="var(--text)">agent prüft</text><text x="248" y="88" fill="var(--text)">rückfrage</text><text x="248" y="140" fill="currentColor">mensch gibt frei</text></g>
               </svg>
             </div>
             <div class="pcard-body">
@@ -349,16 +355,16 @@
           <article class="pcard reveal" style="--tone:244,114,182">
             <div class="pcard-visual egg" id="eggBloom" data-mx="bloom">
               <svg viewBox="0 0 320 170" fill="none" aria-hidden="true">
-                <g stroke="#6b6b76" stroke-width="1.2">
+                <g stroke="var(--text-3)" stroke-width="1.2">
                   <path data-mx="branch" d="M116 85 C150 85 150 36 184 36"/><path data-mx="branch" d="M116 85 H184"/><path data-mx="branch" d="M116 85 C150 85 150 134 184 134"/>
                   <path data-mx="twig" d="M248 36 C264 36 264 22 280 22"/><path data-mx="twig" d="M248 36 C264 36 264 50 280 50"/>
                 </g>
                 <rect data-mx="root" x="20" y="69" width="96" height="32" rx="4" fill="currentColor" fill-opacity=".12" stroke="currentColor"/>
-                <rect data-mx="node" x="184" y="22" width="64" height="28" rx="4" fill="#16161a" stroke="#222228"/>
-                <rect data-mx="node" x="184" y="71" width="64" height="28" rx="4" fill="#16161a" stroke="#222228"/>
-                <rect data-mx="node" x="184" y="120" width="64" height="28" rx="4" fill="#16161a" stroke="#222228"/>
-                <rect data-mx="leaf" x="280" y="15" width="22" height="14" rx="2" fill="#16161a" stroke="#222228"/><rect x="280" y="43" width="22" height="14" rx="2" fill="#16161a" stroke="#222228" class="egg-leaf" id="bloomLeaf"/>
-                <g font-family="DM Mono, ui-monospace, monospace" font-size="9.5"><text x="32" y="89" fill="currentColor"># notizen.md</text><text x="194" y="40" fill="#e8e8ed">## ziel</text><text x="194" y="89" fill="#e8e8ed">## plan</text><text x="194" y="138" fill="#e8e8ed">## fragen</text></g>
+                <rect data-mx="node" x="184" y="22" width="64" height="28" rx="4" fill="var(--bg-card)" stroke="var(--border)"/>
+                <rect data-mx="node" x="184" y="71" width="64" height="28" rx="4" fill="var(--bg-card)" stroke="var(--border)"/>
+                <rect data-mx="node" x="184" y="120" width="64" height="28" rx="4" fill="var(--bg-card)" stroke="var(--border)"/>
+                <rect data-mx="leaf" x="280" y="15" width="22" height="14" rx="2" fill="var(--bg-card)" stroke="var(--border)"/><rect x="280" y="43" width="22" height="14" rx="2" fill="var(--bg-card)" stroke="var(--border)" class="egg-leaf" id="bloomLeaf"/>
+                <g font-family="DM Mono, ui-monospace, monospace" font-size="9.5"><text x="32" y="89" fill="currentColor"># notizen.md</text><text x="194" y="40" fill="var(--text)">## ziel</text><text x="194" y="89" fill="var(--text)">## plan</text><text x="194" y="138" fill="var(--text)">## fragen</text></g>
               </svg>
               <button class="egg-hit" id="bloomEgg" type="button" hidden aria-expanded="false" aria-controls="bloomNote" aria-label="Versteckter Knoten"></button>
               <div class="egg-note" id="bloomNote" hidden>
@@ -378,12 +384,12 @@
           <article class="pcard reveal" style="--tone:167,139,250">
             <div class="pcard-visual egg" id="eggMesh" data-mx="mesh">
               <svg viewBox="0 0 320 170" fill="none" aria-hidden="true" class="mesh-svg">
-                <g stroke="#6b6b76" stroke-width="1.2" stroke-dasharray="4 5" class="mesh-links">
+                <g stroke="var(--text-3)" stroke-width="1.2" stroke-dasharray="4 5" class="mesh-links">
                   <path d="M60 46 L160 86 L260 42"/><path d="M60 46 L80 134 L160 86 L240 134 L260 42"/><path d="M80 134 L240 134"/>
                 </g>
-                <g fill="#16161a" stroke="#6b6b76" stroke-width="1.2" class="mesh-nodes"><circle data-mx="laptop" cx="60" cy="46" r="11"/><circle data-mx="nas" cx="260" cy="42" r="11"/><circle data-mx="server" cx="80" cy="134" r="11"/><circle data-mx="cluster" cx="240" cy="134" r="11"/></g>
+                <g fill="var(--bg-card)" stroke="var(--text-3)" stroke-width="1.2" class="mesh-nodes"><circle data-mx="laptop" cx="60" cy="46" r="11"/><circle data-mx="nas" cx="260" cy="42" r="11"/><circle data-mx="server" cx="80" cy="134" r="11"/><circle data-mx="cluster" cx="240" cy="134" r="11"/></g>
                 <circle cx="160" cy="86" r="18" fill="#141019" stroke="currentColor" stroke-width="1.2"/>
-                <g font-family="DM Mono, ui-monospace, monospace" font-size="9" text-anchor="middle"><text x="160" y="89" fill="currentColor">wg</text><g fill="#6b6b76"><text x="60" y="22">laptop</text><text x="260" y="18">nas</text><text x="80" y="162">server</text><text x="240" y="162">cluster</text></g></g>
+                <g font-family="DM Mono, ui-monospace, monospace" font-size="9" text-anchor="middle"><text x="160" y="89" fill="currentColor">wg</text><g fill="var(--text-3)"><text x="60" y="22">laptop</text><text x="260" y="18">nas</text><text x="80" y="162">server</text><text x="240" y="162">cluster</text></g></g>
               </svg>
               <button class="egg-hit egg-hit--mesh" id="meshEgg" type="button" hidden aria-label="Mesh anpingen (dreimal auslösen)" aria-describedby="meshMsg"></button>
               <p class="egg-msg" id="meshMsg" aria-live="polite"></p>

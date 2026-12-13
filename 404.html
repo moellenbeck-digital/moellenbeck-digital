@@ -3,6 +3,7 @@
 <head>
   <script>document.documentElement.classList.add('js')</script>
   <meta name="theme-color" content="#08080a">
+  <script src="/assets/theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
@@ -11,11 +12,16 @@
   <link rel="icon" href="/assets/md_favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/favicon-180x180.png">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/assets/theme.css">
 </head>
 <body class="legal-document">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
   <nav class="legal-nav" aria-label="Navigation">
     <a class="logo" href="/"><img src="/assets/md_variante1.svg" alt="Moellenbeck-Digital" width="93" height="28"></a>
+    <button class="theme-toggle" type="button" data-theme-toggle role="switch" aria-label="Helles Design" aria-checked="false" hidden>
+          <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg>
+        </button>
     <div class="nav-links">
       <a href="/hausverwaltung/">Hausverwaltung</a>
       <a href="/#kontakt">Kontakt</a>

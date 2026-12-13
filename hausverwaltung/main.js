@@ -7,7 +7,7 @@
 
   /* ── Nav: Mobile-Menü + Zustand beim Scrollen ── */
   const navMenu = document.querySelector('.nav-menu');
-  const mq = window.matchMedia('(max-width: 760px)');
+  const mq = window.matchMedia('(max-width: 1100px)');
   const syncMenu = () => { if (mq.matches) navMenu.removeAttribute('open'); else navMenu.setAttribute('open', ''); };
   syncMenu();
   mq.addEventListener('change', syncMenu);

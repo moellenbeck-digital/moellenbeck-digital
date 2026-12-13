@@ -1,0 +1,45 @@
+/* Seitenkomposition: Ergänzung zu den portablen Tokens in design-system.css. */
+:root[data-theme="light"] .site-nav .nav-inner { background: rgba(255,255,255,.92); border-color: var(--border); backdrop-filter: blur(16px); }
+:root[data-theme="light"] :is(.cap-tile, .pcard, .infra-col, .hv-step, .hv-point, .hv-card, .hv-pilot, .contact-form) { background: var(--bg-elevated); border-color: var(--border); box-shadow: 0 16px 48px -32px rgba(25,28,36,.22); }
+:root[data-theme="light"] :is(.cap-tile, .pcard, .infra-col, .hv-step, .hv-point, .hv-card):hover { border-color: var(--control-border); }
+:root[data-theme="light"] :is(.cap-tile, .pcard, .infra-col, .hv-step, .hv-point, .hv-card)::after,
+:root[data-theme="light"] .pcard::before { opacity: .35; }
+:root[data-theme="light"] :is(.hero-light, .section-light, .contact-light, .film-aurora) { opacity: .55; }
+:root[data-theme="light"] .hero-lines { background-image: linear-gradient(to right, rgba(25,28,36,.05) 1px, transparent 1px); }
+:root[data-theme="light"] :is(.glass-pill, .egg-note, .egg-msg, .md-toggle--hero) { background: var(--bg-elevated); border-color: var(--control-border); }
+:root[data-theme="light"] :is(.field input, .field select, .field textarea) { background-color: var(--bg-elevated); }
+:root[data-theme="light"] .field select option { background: var(--bg-elevated); }
+:root[data-theme="light"] .inbox { background: var(--bg-card); }
+:root[data-theme="light"] :is(.inbox, .inbox-head, .inbox-row, .term, .term-row, .pcard-visual, .tags li, .agent-team, .agx) { border-color: var(--border); }
+:root[data-theme="light"] :is(.pcard-meta, .pcard-link, .field label, .term-row .what, .inbox-row) { color: var(--text-2); }
+:root[data-theme="light"] :is(.term-head, .term-wait .p, .term-wait .who, .inbox-head, .inbox-row .mut, .refs-c) { color: var(--text-3); }
+/* Agentenfarben bleiben in Illustrationen erhalten, kleine Labels werden dunkler. */
+:root[data-theme="light"] :is(.cap-num, .pcard-num, .pcard .tag, .pcard .inbox-foot, .infra-k, .tag-goal, .hv-num, .egg-note .egg-h, .egg-msg) { color: color-mix(in srgb, rgb(var(--tone)) 45%, #191c24); }
+:root[data-theme="light"] .term-row .who[style] { color: color-mix(in srgb, rgb(var(--a)) 45%, #191c24); }
+:root[data-theme="light"] .org-l { color: color-mix(in srgb, rgb(var(--t)) 45%, #191c24); }
+:root[data-theme="light"] :is(.org-row + .org-row, .org-team)::before,
+:root[data-theme="light"] .org-team::after { background: var(--line-2); }
+:root[data-theme="light"] .agx-btn { background: var(--accent-fill); color: var(--accent-ink); }
+:root[data-theme="light"] .agx { --ok-text: #146c4a; --doc-bg: #fff3e8; }
+:root[data-theme="light"] .mx { --doc-bg: #fff3e8; }
+
+.nav-actions { gap: 8px; }
+.guide-nav { flex-wrap: wrap; }
+@media (max-width: 1100px) {
+  :root[data-theme="light"] .site-nav .nav-links { background: var(--bg-elevated); box-shadow: 0 16px 40px rgba(25,28,36,.12); }
+}
+@media (max-width: 760px) {
+  .site-nav .nav-inner { padding-left: 10px; }
+  .site-nav .logo { flex-shrink: 0; }
+  .site-nav .nav-cta { padding-inline: 10px; }
+}
+
+@media (max-width: 400px) {
+  .site-nav { padding-inline: 12px; }
+  .site-nav .nav-inner, .site-nav .nav-actions { gap: 4px; }
+  .site-nav .logo img { width: 64px; height: auto; }
+}
+
+/* Wortmarke mit eigenem Kontrast statt transparenter Schrift; Abstand schützt
+   den Unterstrich vor der Trennlinie der Footer-Metadaten. */
+.footer-wordmark { color: var(--accent-fill); line-height: 1; padding-bottom: .08em; }

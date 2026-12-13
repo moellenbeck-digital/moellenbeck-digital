@@ -6,6 +6,7 @@
   <meta name="description" content="Das aktuelle Design von Moellenbeck-Digital: Farben, Schriften, Komponenten und Avatar zum Übernehmen in Websites, Apps und Agenten.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#08080a">
+  <script src="assets/theme.js"></script>
   <title>Design &amp; Assets · Moellenbeck-Digital</title>
   <link rel="icon" href="assets/md_favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/design-system.css">
@@ -60,6 +61,7 @@
     [hidden] { display: none !important; }
     @media (max-width: 760px) { .guide-hero { grid-template-columns: 1fr; padding-block: 48px; gap: 24px; } .hero-robot { width: 180px; justify-self: start; } .section-heading, .grid { grid-template-columns: 1fr; } .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); } .guide-section { padding-block: 48px; } .guide-nav { gap: 12px; } .code-toolbar { flex-wrap: wrap; } }
   </style>
+  <link rel="stylesheet" href="assets/theme.css">
 </head>
 <body class="md-ui">
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -67,6 +69,10 @@
     <header class="guide-nav">
       <a href="index.html" aria-label="Moellenbeck-Digital – Startseite"><img src="assets/md_variante1.svg" width="93" height="28" alt=""></a>
       <a href="DESIGN.md" download>Designregeln herunterladen</a>
+      <button class="theme-toggle" type="button" data-theme-toggle role="switch" aria-label="Helles Design" aria-checked="false" hidden>
+          <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg>
+        </button>
     </header>
     <main id="main">
       <section class="guide-hero" aria-labelledby="title">
@@ -80,18 +86,18 @@
       </section>
       <nav class="jump-nav" aria-label="Design-Themen"><a href="#farben">Farben</a><a href="#typografie">Typografie</a><a href="#komponenten">Komponenten</a><a href="#avatar">Avatar &amp; Logos</a><a href="#start">Übernehmen</a></nav>
       <section class="guide-section" id="farben" aria-labelledby="colorsTitle">
-        <div class="section-heading"><h2 id="colorsTitle">Dunkel. Klar.<br>Ein warmer Akzent.</h2><p>Drei dunkle Flächen schaffen Tiefe. Orange zeigt die nächste Aktion. Blau und Violett bleiben dezentes Hintergrundlicht oder kennzeichnen einzelne Agenten.</p></div>
+        <div class="section-heading"><h2 id="colorsTitle">Hell oder dunkel.<br>Ein warmer Akzent.</h2><p>Zwei Farbwelten, dieselben Bausteine. Der Schalter oben wechselt das Design und merkt sich die Auswahl. Orange zeigt die nächste Aktion. Blau und Violett bleiben dezentes Hintergrundlicht oder kennzeichnen einzelne Agenten.</p></div>
         <div class="palette">
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--bg)"></div><div class="swatch-copy"><strong>--bg</strong><span>#08080a · Hintergrund</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--bg-elevated)"></div><div class="swatch-copy"><strong>--bg-elevated</strong><span>#111114 · Karten</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--bg-card)"></div><div class="swatch-copy"><strong>--bg-card</strong><span>#16161a · Felder</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--accent)"></div><div class="swatch-copy"><strong>--accent</strong><span>#fb923c · Aktionen</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--text)"></div><div class="swatch-copy"><strong>--text</strong><span>#e8e8ed · Haupttext</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--text-2)"></div><div class="swatch-copy"><strong>--text-2</strong><span>#a1a1aa · Fließtext</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--text-3)"></div><div class="swatch-copy"><strong>--text-3</strong><span>#8b8b96 · Metadaten</span></div></div>
-          <div class="swatch"><div class="swatch-color" style="--swatch:var(--border)"></div><div class="swatch-copy"><strong>--border</strong><span>#222228 · Trennlinien</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--bg)"></div><div class="swatch-copy"><strong>--bg</strong><span><b style="font-weight:400" data-theme-value="--bg">#08080a</b> · Hintergrund</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--bg-elevated)"></div><div class="swatch-copy"><strong>--bg-elevated</strong><span><b style="font-weight:400" data-theme-value="--bg-elevated">#111114</b> · Karten</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--bg-card)"></div><div class="swatch-copy"><strong>--bg-card</strong><span><b style="font-weight:400" data-theme-value="--bg-card">#16161a</b> · Felder</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--accent)"></div><div class="swatch-copy"><strong>--accent</strong><span><b style="font-weight:400" data-theme-value="--accent">#fb923c</b> · Links &amp; Fokus</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--text)"></div><div class="swatch-copy"><strong>--text</strong><span><b style="font-weight:400" data-theme-value="--text">#e8e8ed</b> · Haupttext</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--text-2)"></div><div class="swatch-copy"><strong>--text-2</strong><span><b style="font-weight:400" data-theme-value="--text-2">#a1a1aa</b> · Fließtext</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--text-3)"></div><div class="swatch-copy"><strong>--text-3</strong><span><b style="font-weight:400" data-theme-value="--text-3">#8b8b96</b> · Metadaten</span></div></div>
+          <div class="swatch"><div class="swatch-color" style="--swatch:var(--border)"></div><div class="swatch-copy"><strong>--border</strong><span><b style="font-weight:400" data-theme-value="--border">#222228</b> · Trennlinien</span></div></div>
         </div>
-        <p class="note">Auf Orange steht dunkler Text. <code>--text-muted</code> ist nur für Dekoration reserviert; für lesbare Labels verwenden wir <code>--text-3</code>.</p>
+        <p class="note">Buttons und beide MD_-Wortmarken verwenden in beiden Designs das Markenorange <code>--accent-fill: #fb923c</code>. Orange Buttons behalten dunklen Text. Links und Fokus verwenden im hellen Design ein dunkleres Orange. <code>--text-muted</code> ist nur für Dekoration reserviert; für lesbare Labels verwenden wir <code>--text-3</code>.</p>
       </section>
       <section class="guide-section" id="typografie" aria-labelledby="typeTitle">
         <div class="section-heading"><h2 id="typeTitle">Drei Schriften.<br>Klare Aufgaben.</h2><p>Markante Überschriften, ruhiger Lesetext und technische Details. Alle Schriften werden lokal geladen; die Lizenzdateien liegen im Font-Ordner.</p></div>
@@ -117,13 +123,14 @@
       </section>
       <section class="guide-section" id="start" aria-labelledby="startTitle">
         <div class="section-heading"><h2 id="startTitle">Mitnehmen.<br>Weiterbauen.</h2><p>Für Agenten: die Designregeln als Kontext laden. Für Websites und Apps: CSS, Font-Ordner inklusive Lizenzen und die benötigten Bilder mit derselben Ordnerstruktur übernehmen.</p></div>
-        <div class="resource-links"><a href="DESIGN.md" download>DESIGN.md</a><a href="assets/design-system.css" download>Komponenten &amp; Tokens · CSS</a><a href="assets/fonts/README.txt">Schriften &amp; Lizenzen</a></div>
+        <div class="resource-links"><a href="DESIGN.md" download>DESIGN.md</a><a href="assets/design-system.css" download>Komponenten &amp; Tokens · CSS</a><a href="assets/theme.js" download>Designschalter · JavaScript</a><a href="assets/fonts/README.txt">Schriften &amp; Lizenzen</a></div>
         <div class="code-panel"><div class="code-toolbar"><span>Startpunkt für Agenten</span><button class="md-button md-button--secondary" type="button" data-copy="agent-code" hidden>Kopieren</button></div><pre><code id="agent-code">Lies https://moellenbeck-digital.io/DESIGN.md und verwende
 https://moellenbeck-digital.io/assets/design-system.css als Basis.
 Übernimm die dort dokumentierten Farben, Schriften und Komponenten.
 Verwende den MD-Avatar aus den angegebenen Originaldateien.
 Beachte Tastaturbedienung, Kontraste und reduzierte Bewegung.</code></pre></div>
-        <div class="code-panel"><div class="code-toolbar"><span>HTML · nach dem Kopieren der Assets</span><button class="md-button md-button--secondary" type="button" data-copy="html-code" hidden>Kopieren</button></div><pre><code id="html-code">&lt;link rel="stylesheet" href="assets/design-system.css"&gt;
+        <div class="code-panel"><div class="code-toolbar"><span>HTML · nach dem Kopieren der Assets</span><button class="md-button md-button--secondary" type="button" data-copy="html-code" hidden>Kopieren</button></div><pre><code id="html-code">&lt;!-- Für ein festes helles Design: data-theme="light" auf &lt;html&gt;. --&gt;
+&lt;link rel="stylesheet" href="assets/design-system.css"&gt;
 
 &lt;section class="md-ui" aria-label="Agenten-Assistent"&gt;
   &lt;article class="md-card"&gt;
@@ -139,7 +146,7 @@ Beachte Tastaturbedienung, Kontraste und reduzierte Bewegung.</code></pre></div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </section>
     </main>
-    <footer class="guide-footer"><span>Moellenbeck-Digital · Designstand 27. November 2026</span><a href="index.html">Zur Website</a><a href="DESIGN.md">Designregeln als Markdown</a></footer>
+    <footer class="guide-footer"><span>Moellenbeck-Digital · Designstand 13. Dezember 2026</span><a href="index.html">Zur Website</a><a href="DESIGN.md">Designregeln als Markdown</a></footer>
   </div>
   <script>
     document.querySelectorAll('[data-copy]').forEach((button) => {

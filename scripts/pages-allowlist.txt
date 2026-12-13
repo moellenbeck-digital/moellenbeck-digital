@@ -28,11 +28,15 @@ style.css
 hausverwaltung/main.js
 hausverwaltung/style.css
 assets/design-system.css
+assets/theme.css
+assets/theme.js
 assets/agents.css
 assets/agents.js
 assets/motion.css
 assets/motion.js
 hausverwaltung/assets/design-system.css
+hausverwaltung/assets/theme.css
+hausverwaltung/assets/theme.js
 hausverwaltung/assets/agents.css
 hausverwaltung/assets/agents.js
 hausverwaltung/assets/motion.css
